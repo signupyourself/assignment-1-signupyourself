@@ -11,5 +11,6 @@ then
         echo $writestr > $writefile
     fi
 else 
+    echo "Not all arguments provided"
     exit 1
 fi
